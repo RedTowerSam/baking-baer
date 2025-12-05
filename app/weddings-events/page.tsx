@@ -16,7 +16,7 @@ export default function WeddingsEventsPage() {
             Weddings and Events
           </h1>
           <p className="text-lg leading-relaxed max-w-3xl mx-auto">
-            We're happy to accept custom orders for all of your special occasions. Please contact us for information on setting up your consultation and tasting session.
+            We&apos;re happy to accept custom orders for all of your special occasions. Please contact us for information on setting up your consultation and tasting session.
           </p>
         </div>
       </Section>
@@ -40,7 +40,7 @@ export default function WeddingsEventsPage() {
               Weddings
             </h2>
             <p className="text-base leading-relaxed text-gray-700">
-              The Baking Baer offers the perfect desserts to complete your perfect day. Whether you're looking for the traditional tiered cake, or a dessert bar with all sorts of bite sized treats, we've got you covered. Book a free tasting & consultation consisting of classic vanilla cupcakes, chocolate cupcakes & white chocolate berry cheesecake. Other flavors may be selected to sample for a small fee. We love being the sweetest part of your special day.
+              The Baking Baer offers the perfect desserts to complete your perfect day. Whether you&apos;re looking for the traditional tiered cake, or a dessert bar with all sorts of bite sized treats, we&apos;ve got you covered. Book a free tasting & consultation consisting of classic vanilla cupcakes, chocolate cupcakes & white chocolate berry cheesecake. Other flavors may be selected to sample for a small fee. We love being the sweetest part of your special day.
             </p>
           </div>
 
@@ -50,7 +50,7 @@ export default function WeddingsEventsPage() {
               Special Events
             </h2>
             <p className="text-base leading-relaxed text-gray-700">
-              Our favorite thing we do is make your special day as delicious as possible. Whether it's a wedding, a birthday, a reunion, or any other event you can dream up.
+              Our favorite thing we do is make your special day as delicious as possible. Whether it&apos;s a wedding, a birthday, a reunion, or any other event you can dream up.
             </p>
           </div>
         </div>

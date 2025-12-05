@@ -93,7 +93,7 @@ export default function HomePage() {
             About the Baking Baer
           </h2>
           <p className="text-base md:text-lg leading-relaxed text-center max-w-3xl mx-auto mb-12">
-            Owner, Rebekah Baer, loves to bake her made from scratch recipes. A Tazewell County native, she has been crafting magic since childhood in her mother's kitchen. A combustion between a love for chemistry, and the inability to remain sedentary, fueled the passion for The Baking Baer. She has been honored with first place in Eli's Cheesecake's annual recipe contest two years in a row, and is delighted to be bringing original creations to central Illinois.
+            Owner, Rebekah Baer, loves to bake her made from scratch recipes. A Tazewell County native, she has been crafting magic since childhood in her mother&apos;s kitchen. A combustion between a love for chemistry, and the inability to remain sedentary, fueled the passion for The Baking Baer. She has been honored with first place in Eli&apos;s Cheesecake&apos;s annual recipe contest two years in a row, and is delighted to be bringing original creations to central Illinois.
           </p>
 
           {/* Product Images Grid */}

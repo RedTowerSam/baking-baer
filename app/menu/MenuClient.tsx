@@ -80,7 +80,7 @@ export default function MenuClient() {
                 <div className="bg-white p-6 rounded-lg border border-gray-200">
                   <div className="flex justify-between items-start mb-2">
                     <div>
-                      <h4 className="text-xl font-semibold">9" CLASSIC NEW YORK STYLE</h4>
+                      <h4 className="text-xl font-semibold">9&quot; CLASSIC NEW YORK STYLE</h4>
                       <p className="text-gray-600 mt-1">Serves 12-14 people.</p>
                     </div>
                     <p className="text-lg font-bold text-baer-rose">$48.70</p>
@@ -94,7 +94,7 @@ export default function MenuClient() {
                 {/* Premium Flavors */}
                 <div className="bg-white p-6 rounded-lg border border-gray-200">
                   <div className="flex justify-between items-start mb-4">
-                    <h4 className="text-xl font-semibold">9" PREMIUM FLAVORS</h4>
+                    <h4 className="text-xl font-semibold">9&quot; PREMIUM FLAVORS</h4>
                     <p className="text-lg font-bold text-baer-rose">$58.95</p>
                   </div>
                   <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 text-gray-700">
@@ -125,7 +125,7 @@ export default function MenuClient() {
                 {/* Standard Flavors */}
                 <div className="bg-white p-6 rounded-lg border border-gray-200">
                   <div className="flex justify-between items-start mb-4">
-                    <h4 className="text-xl font-semibold">9" STANDARD FLAVORS</h4>
+                    <h4 className="text-xl font-semibold">9&quot; STANDARD FLAVORS</h4>
                     <p className="text-lg font-bold text-baer-rose">$54.35</p>
                   </div>
                   <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 text-gray-700">
@@ -134,7 +134,7 @@ export default function MenuClient() {
                     <li>• Fudge Brownie</li>
                     <li>• Salted Caramel Toffee</li>
                     <li>• Chocolate Peanut Butter Cup</li>
-                    <li>• Cookies n' Cream</li>
+                    <li>• Cookies n&apos; Cream</li>
                     <li>• Red Velvet</li>
                     <li>• Chocolate French Silk</li>
                     <li>• Banana Cream Pie</li>
@@ -171,14 +171,14 @@ export default function MenuClient() {
                   <div className="grid md:grid-cols-2 gap-6 mb-4">
                     <div className="flex justify-between items-start">
                       <div>
-                        <p className="font-semibold">8" 2-LAYER CAKE</p>
+                        <p className="font-semibold">8&quot; 2-LAYER CAKE</p>
                         <p className="text-sm text-gray-600">Serves 15-20 people</p>
                       </div>
                       <p className="text-lg font-bold text-baer-rose">$51.50</p>
                     </div>
                     <div className="flex justify-between items-start">
                       <div>
-                        <p className="font-semibold">9" 2-LAYER CAKE</p>
+                        <p className="font-semibold">9&quot; 2-LAYER CAKE</p>
                         <p className="text-sm text-gray-600">Serves 20-25 people</p>
                       </div>
                       <p className="text-lg font-bold text-baer-rose">$60.89</p>
@@ -211,8 +211,8 @@ export default function MenuClient() {
                       <li>• Chocolate Peanut Butter Cup</li>
                       <li>• Chocolate Chip Cookie Dough</li>
                       <li>• Salted Caramel</li>
-                      <li>• Cookies n' Cream</li>
-                      <li>• Mint Cookies n' Cream</li>
+                      <li>• Cookies n&apos; Cream</li>
+                      <li>• Mint Cookies n&apos; Cream</li>
                       <li>• Red Velvet with Cream Cheese</li>
                       <li>• Lemon</li>
                       <li>• Raspberry Vanilla</li>
@@ -232,14 +232,14 @@ export default function MenuClient() {
                   <div className="grid md:grid-cols-2 gap-6 mb-4">
                     <div className="flex justify-between items-start">
                       <div>
-                        <p className="font-semibold">8" 2-LAYER CAKE</p>
+                        <p className="font-semibold">8&quot; 2-LAYER CAKE</p>
                         <p className="text-sm text-gray-600">Serves 15-20 people</p>
                       </div>
                       <p className="text-lg font-bold text-baer-rose">$60.89</p>
                     </div>
                     <div className="flex justify-between items-start">
                       <div>
-                        <p className="font-semibold">9" 2-LAYER CAKE</p>
+                        <p className="font-semibold">9&quot; 2-LAYER CAKE</p>
                         <p className="text-sm text-gray-600">Serves 20-25 people</p>
                       </div>
                       <p className="text-lg font-bold text-baer-rose">$70.25</p>
@@ -296,7 +296,7 @@ export default function MenuClient() {
                       <li>• Vanilla</li>
                       <li>• Funfetti</li>
                       <li>• Chocolate Fudge</li>
-                      <li>• Cookies n' Cream</li>
+                      <li>• Cookies n&apos; Cream</li>
                       <li>• Carrot Cake</li>
                       <li>• Lemon</li>
                       <li>• Pumpkin</li>
@@ -331,7 +331,7 @@ export default function MenuClient() {
                       <li>• Vanilla Raspberry</li>
                       <li>• Lemon</li>
                       <li>• Key Lime</li>
-                      <li>• Strawberries n' Cream</li>
+                      <li>• Strawberries n&apos; Cream</li>
                       <li>• Strawberry Lemonade</li>
                       <li>• Strawberry Kiwi</li>
                       <li>• Blue Raspberry Lemonade</li>
