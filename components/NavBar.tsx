@@ -92,7 +92,7 @@ export function NavBar() {
                 </svg>
               </a>
               <Link
-                href="mailto:rebekah@thebakingbaerbakery.com?subject=Website%20Inquiry"
+                href="mailto:thebakingbaer@gmail.com?subject=Website%20Inquiry"
                 className="bg-baer-rose text-white px-4 py-2 rounded text-sm font-medium hover:bg-opacity-90 transition-colors"
               >
                 Contact
@@ -172,7 +172,7 @@ export function NavBar() {
 
               {/* Contact Button */}
               <Link
-                href="mailto:rebekah@thebakingbaerbakery.com?subject=Website%20Inquiry"
+                href="mailto:thebakingbaer@gmail.com?subject=Website%20Inquiry"
                 onClick={handleLinkClick}
                 className="bg-baer-rose text-white px-12 py-3 rounded text-sm font-medium hover:bg-opacity-90 transition-colors"
               >

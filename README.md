@@ -107,7 +107,7 @@ baking-baer/
 ## Contact Information
 
 - **Phone**: (309) 202-8347
-- **Email**: rebekah@thebakingbaerbakery.com
+- **Email**: thebakingbaer@gmail.com
 - **Instagram**: [@thebakingbaer](http://instagram.com/thebakingbaer)
 - **Facebook**: [/thebakingbaer](http://facebook.com/thebakingbaer)
 - **Service Area**: Tazewell, Peoria, and surrounding Central Illinois counties
